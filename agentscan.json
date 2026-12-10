@@ -1,21 +1,21 @@
 {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.3/agentscan_0.1.3_windows_amd64.zip",
+            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.4/agentscan_0.1.4_windows_amd64.zip",
             "bin": [
                 "agentscan.exe",
                 "agentscan-mcp.exe"
             ],
-            "hash": "9b4c2920e44ce1ad144a1467ddf2d6df0dc32396d722cf2583c9a695b7f7d0d0"
+            "hash": "7e8ef9a710490b128402ac657c3077109fe4d04f199857d8d2f2b19679a93873"
         },
         "arm64": {
-            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.3/agentscan_0.1.3_windows_arm64.zip",
+            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.4/agentscan_0.1.4_windows_arm64.zip",
             "bin": [
                 "agentscan.exe",
                 "agentscan-mcp.exe"
             ],
-            "hash": "758052a64938f2bee669a0ef30af3c7617e3fdc8c503a5a1ccded0042f292537"
+            "hash": "3aaff0209c651f3b7adec6d94415bdda510f4a70c3e1002ce7f3d37ff92edf0e"
         }
     },
     "homepage": "https://github.com/blagawuga/agentscan",
