@@ -1,0 +1,24 @@
+{
+    "version": "0.1.3",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.3/agentscan_0.1.3_windows_amd64.zip",
+            "bin": [
+                "agentscan.exe",
+                "agentscan-mcp.exe"
+            ],
+            "hash": "9b4c2920e44ce1ad144a1467ddf2d6df0dc32396d722cf2583c9a695b7f7d0d0"
+        },
+        "arm64": {
+            "url": "https://github.com/blagawuga/agentscan/releases/download/v0.1.3/agentscan_0.1.3_windows_arm64.zip",
+            "bin": [
+                "agentscan.exe",
+                "agentscan-mcp.exe"
+            ],
+            "hash": "758052a64938f2bee669a0ef30af3c7617e3fdc8c503a5a1ccded0042f292537"
+        }
+    },
+    "homepage": "https://github.com/blagawuga/agentscan",
+    "license": "MIT",
+    "description": "Find the secret your AI coding agent just wrote into your repo"
+}
