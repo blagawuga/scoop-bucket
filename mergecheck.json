@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/blagawuga/mergecheck/releases/download/v0.1.0/mergecheck_0.1.0_windows_amd64.zip",
+            "bin": [
+                "mergecheck.exe"
+            ],
+            "hash": "c6adc80c394ff9d9aedbe948325b59fef135f94727414abcfccaf068db44ce47"
+        },
+        "arm64": {
+            "url": "https://github.com/blagawuga/mergecheck/releases/download/v0.1.0/mergecheck_0.1.0_windows_arm64.zip",
+            "bin": [
+                "mergecheck.exe"
+            ],
+            "hash": "3cbdb1a2e859ce969a84e701470b2170b0c6a113d04eeea25f7bb34e7a618eb0"
+        }
+    },
+    "homepage": "https://github.com/blagawuga/mergecheck",
+    "license": "MIT",
+    "description": "Do these branches pass when merged together?"
+}
