@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/blagawuga/raftgame/releases/download/v0.1.0/raftgame_0.1.0_windows_amd64.zip",
+            "bin": [
+                "raftgame.exe"
+            ],
+            "hash": "94eac65deca47f7098ccf07c3d0a0114d1fdaa3ccca5f83b2493da9a4500d8fe"
+        },
+        "arm64": {
+            "url": "https://github.com/blagawuga/raftgame/releases/download/v0.1.0/raftgame_0.1.0_windows_arm64.zip",
+            "bin": [
+                "raftgame.exe"
+            ],
+            "hash": "fcf809fb47a121b3def5a88c1c60ace7e2bf6a3553abfa4f191b36938291caa8"
+        }
+    },
+    "homepage": "https://github.com/blagawuga/raftgame",
+    "license": "MIT",
+    "description": "Learn distributed systems by writing Go you can test"
+}
